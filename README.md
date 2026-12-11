@@ -1,5 +1,12 @@
 # PDC Elasticsearch
 
+### Requirements ###
+
+The following plugins must be installed and active:
+
+* [ElasticPress](https://wordpress.org/plugins/elasticpress/)
+* [OpenPDC Base](https://github.com/OpenWebconcept/plugin-pdc-base)
+
 ### How do I get set up? ###
 
 * Unzip and/or move all files to the /wp-content/plugins/pdc-elasticsearch directory
