@@ -5,6 +5,7 @@
  * Plugin URI:        https://www.yardinternet.nl
  * Description:       PDC Elasticsearch
  * Version:           1.1.6
+ * Requires Plugins:  elasticpress, pdc-base
  * Author:            Yard Internet
  * Author URI:        https://www.yardinternet.nl/
  * License:           GPL-3.0

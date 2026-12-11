@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## Version 1.2.0
+
+### Chore
+
+- Declare ElasticPress and OpenPDC Base in the `Requires Plugins` plugin header
+
 ## Version 1.1.6
 
 ### Fix
